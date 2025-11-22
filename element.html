@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2::first-letter{
+            font-size: 3rem;
+            font-weight: bolder;
+            color: rgb(255, 0, 179);
+            padding-right: 3px;
+            float: left;
+        }
+        h3::first-line{
+            font-size: 1rem;
+            font-weight: bold;
+            color: brown;
+            text-transform: uppercase;
+
+
+        }
+        h4::before{
+            content: '**';
+        }
+        h4::after{
+            content: 'psuedo element';
+            font-size: 1.5rem;
+            color: blueviolet;
+        }
+        h5::selection{
+            color: aqua;
+            background-color: brown;
+        }
+        </style>
+</head>
+<body>
+    <h2>Psuedo Element</h2>
+    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod quos sequi nemo fuga, molestiae rerum, ex saepe sit, nostrum quam corporis? Tenetur accusantium eaque quibusdam doloremque, odit qui dignissimos voluptates.</h3>
+    <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod quos sequi nemo fuga</h4>
+    <h5>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod quos sequi nemo fuga, molestiae rerum, ex saepe sit, nostrum quam corporis? Tenetur </h5>
+
+</body>
+</html>
